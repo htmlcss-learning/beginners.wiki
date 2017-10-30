@@ -3,10 +3,9 @@
 
  ## HTML / CSS
 
-        [https://www.codecademy.com/fr/tracks/french](https://www.codecademy.com/fr/tracks/french)
-        [https://www.codecademy.com/fr/tracks/web](https://www.codecademy.com/fr/tracks/web)
-
-        [https://www.w3schools.com/html/default.asp](https://www.w3schools.com/html/default.asp)
+[https://www.codecademy.com/fr/tracks/french](https://www.codecademy.com/fr/tracks/french)
+[https://www.codecademy.com/fr/tracks/web](https://www.codecademy.com/fr/tracks/web)
+[https://www.w3schools.com/html/default.asp](https://www.w3schools.com/html/default.asp)
         (En anglais mais vous pouvez utiliser google traduction)
 
 ## Media Queries
