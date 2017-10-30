@@ -9,12 +9,13 @@
         [https://www.w3schools.com/html/default.asp](https://www.w3schools.com/html/default.asp)
         (En anglais mais vous pouvez utiliser google traduction)
 
-    ## Media Queries
+## Media Queries
 
         [https://www.alsacreations.com/article/lire/930-css3-media-queries.html](https://www.alsacreations.com/article/lire/930-css3-media-queries.html)
         [http://fr.learnlayout.com/media-queries.html](http://fr.learnlayout.com/media-queries.html)
 
-    ## FlexBox
+
+## FlexBox
 
         [http://fr.learnlayout.com/media-queries.html](http://fr.learnlayout.com/media-queries.html)
         [http://fr.learnlayout.com/media-queries.html](http://fr.learnlayout.com/media-queries.html)
